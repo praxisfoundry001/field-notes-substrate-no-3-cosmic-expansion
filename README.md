@@ -82,10 +82,4 @@ Recommended companion works:
 
 ## Citation / DOI
 
-PDF available via DOI link:
-
-**DOI:** pending Zenodo publication
-
-After Zenodo publication, replace this line with:
-
-**DOI:** https://doi.org/[FINAL_DOI]
+PDF available via DOI link: https://doi.org/10.5281/zenodo.20581553
